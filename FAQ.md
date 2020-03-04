@@ -1,1 +1,1 @@
-* PlayerState playback position doesn't update continuously #13
+* PlayerState playback position doesn't update continuously see issue [13](https://github.com/brim-borium/spotify_sdk/issues/13)
