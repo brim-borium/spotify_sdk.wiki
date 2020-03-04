@@ -1,0 +1,1 @@
+* PlayerState playback position doesn't update continuously #13
